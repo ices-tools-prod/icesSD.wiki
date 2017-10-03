@@ -7,6 +7,7 @@
 library(icesSD)
 sd <- getSD()
 cats <- sd[sd$ActiveYear==2017,
-           c("DataCategory","StockKeyLabel","SpeciesCommonName","ExpertGroup")]
+           c("SpeciesCommonName","StockKeyLabel","DataCategory","ExpertGroup")]
+rownames(cats) <- NULL
 cats
 ```
