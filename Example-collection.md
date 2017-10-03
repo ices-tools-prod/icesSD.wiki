@@ -1,4 +1,4 @@
-# Extract data category of all stocks from 2017:
+### Extract data category of all stocks from 2017
 
 ```r
 library(icesSD)
