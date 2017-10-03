@@ -1,3 +1,5 @@
+## Examples
+
 ### Extract data category of all stocks from 2017
 
 ```r
