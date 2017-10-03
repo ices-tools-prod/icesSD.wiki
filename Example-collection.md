@@ -1,6 +1,4 @@
-Welcome to the icesSD wiki!
-
-Here's an example that extracts the data category of all stocks from 2017:
+# Extract data category of all stocks from 2017:
 
 ```r
 library(icesSD)
